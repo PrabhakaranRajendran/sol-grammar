@@ -74,7 +74,7 @@ data class TextStats(
         fun score(words: Int, issues: Int): Int {
             if (words == 0) return 0
             val density = issues.toDouble() / words
-            return (100 * (1 - (density * 4).coerceAtMost(1.0))).roundToInt().coerceIn(0, 100)
+            return (100 * (1 - (density * 2.5).coerceAtMost(1.0))).roundToInt().coerceIn(0, 100)
         }
     }
 }
